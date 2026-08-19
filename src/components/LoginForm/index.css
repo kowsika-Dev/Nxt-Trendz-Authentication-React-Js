@@ -1,0 +1,59 @@
+/* Write your CSS code here */
+.login-bg-container {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20vh;
+  margin-right: 50px;
+  margin-left: 50px;
+}
+
+.login-image {
+  height: 350px;
+  width: 500px;
+  margin-right: 50px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 0px 4px 0px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  justify-content: center;
+}
+
+.nxt-trendz-logo {
+  height: 30px;
+  
+}
+
+.input-field-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+.label {
+  color: #64748b;
+  font-size: 10px;
+}
+.input-field {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #64748b;
+  outline: none;
+}
+
+.login-button {
+  border: none;
+  outline: none;
+  background-color: blue;
+  border-radius: 6px;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  margin-top: 15px;
+  height: 40px;
+}
